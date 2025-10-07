@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Rusu_Tudor_Lab1/1.0.0": {
+        "runtime": {
+          "Rusu_Tudor_Lab1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Rusu_Tudor_Lab1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

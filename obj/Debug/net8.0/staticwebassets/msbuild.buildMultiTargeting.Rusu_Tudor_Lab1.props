@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/Rusu_Tudor_Lab1.props" />
+</Project>
